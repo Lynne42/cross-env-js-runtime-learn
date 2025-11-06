@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cross Runtime Demo</title>
+</head>
+
+<body>
+  <div id="root"></div>
+  <div id="route"></div>
+  <div id="qiantao">
+    <div style="border: solid 1px red; height: 300px;display: flex; flex-direction: column;">
+      <header style="border-bottom: solid 1px #ccc;">这里是layout</header>
+      <div style="display: flex;height: 100%;">
+        <nav style="width: 200px">
+          <ul style="list-style: none;">
+            <li>
+              <a href="/about">about</a>
+            </li>
+            <li><a href="/dashboard">dashboard</a></li>
+            <li><a href="/posts">posts</a></li>
+            <li><a href="/posts/1">posts/1</a></li>
+          </ul>
+                 
+        </nav>
+        <div 
+          style="border-left: solid 1px #ccc;flex: 1;height: 100%;"
+          class="layout-container"
+          id="layoutComponent">
+          layout component
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script>
+    window.accessKey = '4f6e66008a2e25e1e0c3ca910477dde8';
+  </script>
+  <script type="module" src="/src/browser.js"></script>
+</body>
+
+</html>

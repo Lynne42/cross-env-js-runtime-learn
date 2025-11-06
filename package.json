@@ -1,0 +1,19 @@
+{
+  "name": "cross-env-js-runtime-learn",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:node": "npx nodemon src/node.js",
+    "start:bun": "bun src/bun.js",
+    "start:browser": "npx http-server . -c-1 --cors=* --open index.html -P http://localhost:8080?"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.3",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
